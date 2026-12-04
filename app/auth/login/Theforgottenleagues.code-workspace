@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"name": "node_modules",
+			"path": "../../../../Fantasy/node_modules"
+		},
+		{
+			"name": "TheForgottenLeagues",
+			"path": "../../.."
+		}
+	],
+	"settings": {}
+}
